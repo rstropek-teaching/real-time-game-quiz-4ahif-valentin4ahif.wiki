@@ -9,7 +9,23 @@ But there is one additional rule: after each placement the player must turn one 
 
 ### Here is an example to make things clearer:
 This is the game field at the start, before the first player places his symbol.
+![Blank Game Field](https://github.com/rstropek-teaching/real-time-game-quiz-4ahif-valentin4ahif/blob/master/blanket.PNG)
 
-Than the game starts and player one presses at any free space to place a cross or a circle.
+Than the game starts: The first player presses at any free space to place a cross or a circle and chooses one of the four game areas which he would like to turn around 90 degrees.
 
+Next, player two placed his symbol and turns any game field.
+
+After a few minutes, the game could look like this:
+![Field During Game](https://github.com/rstropek-teaching/real-time-game-quiz-4ahif-valentin4ahif/blob/master/beforeLastTurn.PNG)
+
+Now keep in mind that the player with the green circle is on turn. Think of where he can place one more circle and which game area he has to turn to win the game.
+
+In case you did not spot it, here is the solution:
+![Before Last Turn](https://github.com/rstropek-teaching/real-time-game-quiz-4ahif-valentin4ahif/blob/master/duringGame.PNG)
+
+He placed the circle near the right bottom of the fourth game field. Now, figure out which field he has to turn to finally win the game.
+
+You were right! In this case, it is the same field he just places his circle.
+Now the game is over, because the player has five of his in a row:
+![Finished Game](https://github.com/rstropek-teaching/real-time-game-quiz-4ahif-valentin4ahif/blob/master/finishedGame.PNG)
 ## Technical concept
