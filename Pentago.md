@@ -29,3 +29,8 @@ You were right! In this case, it is the same field he just places his circle.
 Now the game is over, because the player has five of his in a row:
 ![Finished Game](https://github.com/rstropek-teaching/real-time-game-quiz-4ahif-valentin4ahif/blob/master/finishedGame.PNG)
 ## Technical concept
+This application gets written in Typescript and HTML/CSS.
+Additionally, to the basic functions of the script language, I will need some npm-packages who make it easier for me to code.
+To see something on the screen, I use the SnapSVG library. Also, to recognise clicks at the screen I have to use the touch events from MDN.
+The connection between the Clients and a Web Server are Web Sockets.
+The hole application will run on the node.js engine.
